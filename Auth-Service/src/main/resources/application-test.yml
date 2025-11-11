@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: tradeShiftPortfolioTest
+  cloud:
+    config:
+      enabled: false
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
+  datasource:
+    url: jdbc:mysql://localhost:3306/tradeshift_portfolio
+    username: root
+    password: Anil@123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+server:
+  port: 8081
+
+eureka:
+  client:
+    enabled: false
